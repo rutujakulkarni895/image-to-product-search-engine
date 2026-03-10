@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+product_images/
+embeddings/*.npy
+.DS_Store
